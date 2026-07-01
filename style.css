@@ -1,0 +1,374 @@
+*{
+    margin :0;
+    font-family: 'Poppins',sans-serif;
+    box-sizing:border-box;
+}
+
+.navbar{
+    height: 85px;
+    background-color: #0B1F3A;
+    color: white;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding:0 60px;
+    position: sticky;
+    top: 0;
+    z-index:1000;
+}
+.nav-logo{
+    height: 50px;
+    width:280px;
+    display: flex;
+    align-items: center;
+    gap:13px;
+}
+.logo{
+    background-image: url("logo_arc.png");
+    background-size: contain;
+    background-repeat: no-repeat;
+    background-position: center;
+    height: 55px;
+    width: 55px;
+}
+.logo-text h1{
+    font-size: 2rem;
+    margin: 0px;
+    color: white;
+}
+.logo-text p{
+    font-size: 0.75rem;
+    margin: 0px;
+    color:#D1D5DB ;
+}
+
+.items{
+    list-style-type: none;
+    display: flex;
+    align-items: center;
+    gap:35px;
+}
+
+a:hover{
+   
+}
+a{
+    text-decoration: none;
+    color: white;
+    transition: color 0.3s ease;
+
+}
+.mode{
+    background-image: url(<i class="fa-solid fa-brightness-low">);
+}
+
+.hero-section{
+     background: linear-gradient(rgba(10,20,40,.65),rgba(10,20,40,.65)),url("hero-image 2.jpg");
+
+    background-size: cover;
+    background-repeat: no-repeat;
+    background-position: center;
+    height: 500px;
+    display: flex;
+    align-items: center;
+    padding-left: 8%;
+}   
+
+.hero-text{
+    width:600px;
+    color:white;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+.hero-text h1{
+    font-size: 55px;
+    margin-bottom: 20px;
+}
+
+.hero-text p{
+    font-size: 20px;
+    line-height: 1.7;
+    margin-bottom: 35px;
+    margin: width 35px;
+    max: width 500px;
+}
+.hero-buttons{
+    display:flex;
+    gap:20px;
+}
+
+.hero-buttons button{
+    padding:15px 30px;
+    font-size: 17px;
+    border: none;
+    border-radius: 8px;
+    transition:.3s
+}
+
+.btn-primary{
+    background: #0066ff;
+    color: white;
+    display:inline-block;
+    text-decoration:none;
+    cursor:pointer;
+
+}
+
+.btn-primary:hover{
+    background:#0066ff;
+    transform: translateY(-3px);
+}
+
+.btn-secondary{
+    background: transparent;
+    color: white;
+    border:2px solid white;
+}
+
+.btn-secondary:hover{
+    background:#D4A017;
+    color:#0b1d3a;
+    transform: translateY(-3px);
+}
+
+.statistics{
+    display:flex;
+    flex-wrap: wrap;
+    justify-content: space-evenly;
+    background-color: #F8FAFC;
+    padding: 50px 20px;
+}
+
+
+.floating-cards{
+    height:180px;
+    width:230px;
+    border-radius:12px;
+    background-color:white;
+    color: black;
+    padding:20px 0px 15px;
+    margin-top:15px;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+
+.floating-cards:hover{
+    transform: translateY(-8px);
+    box-shadow: 0 10px 20px rgba(0,0,0,0.15);
+}
+
+
+.card-image{
+    font-size:2.8rem;
+    color:#D4A017;
+    margin-bottom: 15px;
+}
+
+.card-content{
+    margin-left: 1rem;
+    margin-right: 1rem;
+    text-align: center;
+}
+
+.card-content h2{
+    font-size: 2.5rem;
+    margin: 15px 0 10px;
+    color: #0B1F3A;
+}
+
+.card-content p{
+    color: #555;
+    font-size: 1rem;
+}
+
+.alumni-search{
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    margin:20px 0;
+}
+
+.search-input{
+    width:450px;
+    padding:15px;
+    border:1px solid #ccc;
+    border-radius:8px 0 0 8px;
+    outline:none;
+}
+
+.search-icon{
+    background:#0B1D3A;
+    color:white;
+    padding:15px 18px;
+    border-radius:0 8px 8px 0;
+    cursor:pointer;
+}
+
+
+
+.directory{
+    text-align:center;
+    padding:50px 0;
+}
+
+.alumni-container{
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 30px;
+    padding: 50px;
+}
+
+.alumni-card{
+    width: 260px;
+    background-color: white;
+    border-radius: 12px;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+    padding: 25px;
+    text-align: center;
+    transition: 0.3s;
+}
+
+
+.alumni-card:hover{
+    transform: translateY(-8px);
+    transition:.3s;
+    box-shadow: 0 10px 20px rgba(0,0,0,0.15);
+}
+
+
+.profile-icon{
+    font-size: 60px;
+    margin-bottom: 15px;
+}
+
+
+.batch{
+    color: gray;
+    margin: 8px 0;
+}
+
+.role{
+    color: #0B1F3A;
+    font-weight: bold;
+    margin: 8px 0;
+}
+
+.company{
+    color: #D4A017;
+    font-weight: bold;
+    margin-bottom: 20px;
+}
+
+
+.view-profile{
+    background-color: #0B1F3A;
+    color: white;
+    border: none;
+    padding: 10px 20px;
+    border-radius: 6px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.view-profile:hover{
+    background-color: #D4A017;
+    color: black;
+}
+
+
+.filters{
+    margin-bottom:40px;
+}
+
+
+body{
+    background:#F8FAFC;
+}
+
+
+
+.dashboard{
+    padding: 50px 8%;
+    background-color: #F8FAFC;
+    min-height: 100vh;
+}
+
+.dashboard-header{
+    text-align: center;
+    margin-bottom: 40px;
+}
+
+.dashboard-header h1{
+    color:#0B1D3A;
+    font-size: 2.5rem;
+    margin-bottom: 10px;
+}
+
+.dashboard-header p{
+    color:#555;
+    font-size:18px;
+}
+
+.dashboard-cards{
+    display:grid;
+    grid-template-columns: repeat(auto-fit,minmax(220px,1fr));
+    gap:25px;
+    margin-bottom:60px;
+}
+
+.dashboard-card{
+    background:white;
+    padding:30px;
+    text-align:center;
+    border-radius:15px;
+    box-shadow:0 5px 15px rgba(0,0,0,.1);
+    transition:.3s;
+}
+
+.dashboard-card:hover{
+    transform:translateY(-8px);
+}
+
+.dashboard-card i{
+    font-size:40px;
+    color:#D4A017;
+    margin-bottom:20px;
+}
+
+.dashboard-card h3{
+    color:#0B1D3A;
+    margin-bottom:10px;
+}
+
+.recent-alumni{
+    margin-top:50px;
+}
+
+.recent-alumni h2{
+    text-align:center;
+    margin-bottom:30px;
+}
+
+.alumni-list{
+    display:flex;
+    justify-content:center;
+    gap:30px;
+    flex-wrap:wrap;
+}
+
+.alumni-item{
+    background:white;
+    width:220px;
+    padding:25px;
+    text-align:center;
+    border-radius:15px;
+    box-shadow:0 5px 15px rgba(0,0,0,.1);
+}
+
+.alumni-item i{
+    font-size:45px;
+    color:#2563EB;
+    margin-bottom:15px;
+}
